@@ -1,6 +1,6 @@
 **mongoPython.py**
 
-It takes data from mongodb and indexes data in ElasticSearch using bulk api. 
+It takes data from mongodb using mongoengine. It then stores this data to ElasticSearch using bulk api (Bulk indexing). 
 
 Improvements to be done mongoPython.py :
  1. We will always need to manually enter each field when reading different type data from mongodb.
